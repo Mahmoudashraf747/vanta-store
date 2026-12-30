@@ -1,0 +1,8 @@
+node_modules/
+.env
+data/*.db
+data/*.db-*
+data/backups/
+data/uploads/
+data/.session-secret
+*.zip

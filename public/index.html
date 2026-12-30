@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VANTA | Wear your identity.</title>
+<meta name="description" content="VANTA men's streetwear. Wear your identity.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <button class="icon-btn menu-btn" data-act="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="drawer" id="menu-btn">
+      <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <a class="logo" href="#/" aria-label="VANTA home">VANTA</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#/">Home</a>
+      <a href="#/shop">Shop</a>
+      <a href="#/shop?sort=newest">New Arrivals</a>
+      <a href="#/help">Help</a>
+    </nav>
+    <div class="icons">
+      <button class="icon-btn" data-act="search-open" aria-label="Search">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      </button>
+      <a class="icon-btn" href="#/account" aria-label="Account">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+      </a>
+      <a class="icon-btn" href="#/wishlist" aria-label="Wishlist">
+        <svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.5 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z"/></svg>
+      </a>
+      <a class="icon-btn" href="#/bag" aria-label="Bag" id="bag-link">
+        <svg viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="count" data-count="bag" hidden>0</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <div class="ticker-group"><span>Wear your identity.</span><span>Men&rsquo;s streetwear</span><span>Made for Egypt</span><span>Cash on delivery</span></div>
+    <div class="ticker-group"><span>Wear your identity.</span><span>Men&rsquo;s streetwear</span><span>Made for Egypt</span><span>Cash on delivery</span></div>
+  </div>
+</div>
+
+<div class="scrim" data-act="menu-close"></div>
+<aside class="drawer" id="drawer" aria-label="Menu">
+  <div class="drawer-top"><span class="logo">VANTA</span><button class="icon-btn" data-act="menu-close" aria-label="Close menu"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <nav aria-label="Mobile main">
+    <a href="#/">Home</a>
+    <a href="#/shop">Shop</a>
+    <a href="#/help">Help</a>
+  </nav>
+  <nav class="sub" aria-label="Account and help" style="margin-top:18px">
+    <a href="#/account">Account</a>
+    <a href="#/wishlist">Wishlist</a>
+    <a href="#/bag">Bag</a>
+    <a href="#/track">Track an order</a>
+  </nav>
+</aside>
+
+<div class="search" id="search" role="dialog" aria-label="Search VANTA">
+  <div class="wrap">
+    <form class="search-row" id="search-form">
+      <label class="sr" for="q-input">Search VANTA</label>
+      <input id="q-input" name="q" type="search" placeholder="Search tees, hoodies, cargo..." autocomplete="off">
+      <button class="icon-btn" type="button" data-act="search-close" aria-label="Close search"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </form>
+  </div>
+</div>
+
+<main id="main" tabindex="-1"><div id="app"><section class="wrap page-pad" aria-busy="true" aria-label="Loading"><div class="sk sk-title"></div><div class="grid"><div class="card sk-card" aria-hidden="true"><div class="media sk"></div><div class="card-body"><div class="sk sk-line w60"></div><div class="sk sk-line w35"></div></div></div><div class="card sk-card" aria-hidden="true"><div class="media sk"></div><div class="card-body"><div class="sk sk-line w60"></div><div class="sk sk-line w35"></div></div></div></div></section></div></main>
+
+<div class="modal" id="modal" aria-hidden="true"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <div class="logo">VANTA</div>
+      <p style="margin-top:12px">Wear your identity.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="#/shop">Shop</a>
+      <a href="#/help">Help and FAQ</a>
+      <a href="#/track">Track an order</a>
+    </nav>
+    <div>
+      <h4>Account</h4>
+      <nav aria-label="Account links" style="display:grid;gap:10px">
+        <a href="#/account" class="muted">Account</a>
+        <a href="#/wishlist" class="muted">Wishlist</a>
+        <a href="/admin" class="muted">Staff admin</a>
+      </nav>
+      <p style="margin-top:14px" id="foot-contact"></p>
+    </div>
+  </div>
+  <div class="wrap foot-note">
+    Products, sizes and prices are sample data until the store team loads the real catalog. Cash on delivery is the only payment method. &copy; VANTA
+  </div>
+</footer>
+
+<script src="/art.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
